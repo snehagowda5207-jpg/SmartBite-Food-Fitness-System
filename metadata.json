@@ -1,0 +1,6 @@
+{
+  "name": "SmartBite",
+  "description": "AI-powered online food ordering and fitness nutrition management platform with ingredient transparency, allergen warnings, and personalized daily tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
